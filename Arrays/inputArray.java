@@ -11,7 +11,7 @@ public  class inputArray{
         marks[3] = sc.nextInt();
         marks[4] = sc.nextInt();
         for(int i=0; i<5; i++){
-            System.out.print(marks[i] + " ");
+            System.out.println(marks[i]);
         }
     }
 }
